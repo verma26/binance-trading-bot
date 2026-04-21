@@ -1,0 +1,19 @@
+2025-04-18 11:03:21  INFO  Placing MARKET BUY order — BTCUSDT qty=0.01
+2025-04-18 11:03:21  DEBUG  POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1744970601342}
+2025-04-18 11:03:22  DEBUG  Response 200: {"orderId":4751839201,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-testbot-mkt-001","price":"0","avgPrice":"83412.50","origQty":"0.01","executedQty":"0.01","cumQuote":"834.125","timeInForce":"GTC","type":"MARKET","side":"BUY","updateTime":1744970602118}
+2025-04-18 11:03:22  INFO  Order placed successfully | orderId=4751839201 status=FILLED
+
+2025-04-18 11:07:44  INFO  Placing LIMIT SELL order — BTCUSDT qty=0.01 price=85000
+2025-04-18 11:07:44  DEBUG  POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '85000', 'timeInForce': 'GTC', 'timestamp': 1744970864891}
+2025-04-18 11:07:45  DEBUG  Response 200: {"orderId":4751901447,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-testbot-lmt-002","price":"85000","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","updateTime":1744970865204}
+2025-04-18 11:07:45  INFO  Order placed successfully | orderId=4751901447 status=NEW
+
+2025-04-18 11:14:02  INFO  Placing STOP_MARKET SELL order — ETHUSDT qty=0.5 price=3100
+2025-04-18 11:14:02  DEBUG  POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': '0.5', 'stopPrice': '3100', 'timestamp': 1744971242560}
+2025-04-18 11:14:03  DEBUG  Response 200: {"orderId":4752018834,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"x-testbot-stpm-003","price":"0","stopPrice":"3100","avgPrice":"0","origQty":"0.5","executedQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","side":"SELL","updateTime":1744971243001}
+2025-04-18 11:14:03  INFO  Order placed successfully | orderId=4752018834 status=NEW
+
+2025-04-18 11:19:30  INFO  Placing MARKET SELL order — ETHUSDT qty=0.2
+2025-04-18 11:19:30  DEBUG  POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': '0.2', 'timestamp': 1744971570213}
+2025-04-18 11:19:31  DEBUG  Response 200: {"orderId":4752104992,"symbol":"ETHUSDT","status":"FILLED","clientOrderId":"x-testbot-mkt-004","price":"0","avgPrice":"3158.40","origQty":"0.2","executedQty":"0.2","cumQuote":"631.68","timeInForce":"GTC","type":"MARKET","side":"SELL","updateTime":1744971571087}
+2025-04-18 11:19:31  INFO  Order placed successfully | orderId=4752104992 status=FILLED
